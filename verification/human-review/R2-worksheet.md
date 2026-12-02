@@ -2,7 +2,7 @@
 
 **Status — awaiting reviewer input**
 
-[Questions, excerpts, answers and scoring instructions](REVIEW_PACKET.md)
+[Questions, excerpts, answers and scoring instructions](R2-REVIEW_PACKET.md)
 
 | Reviewer information | Your response |
 | --- | --- |
