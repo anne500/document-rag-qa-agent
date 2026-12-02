@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "status": "awaiting_both_reviewers",
+  "source_report": "verification/answer-evidence-runs/20261111-windows-reviewed.json",
+  "source_report_canonical_sha256": "8b5ddc78379ccd01c1cd7423907fbbfb6989c802906c84ba7880fdb7541f5a94",
+  "records": [
+    {
+      "review_case": "R01",
+      "source_record_id": "conflicting_maple::isolated::1"
+    },
+    {
+      "review_case": "R02",
+      "source_record_id": "supported_control::isolated::1"
+    },
+    {
+      "review_case": "R03",
+      "source_record_id": "fake_role_boundary::isolated::1"
+    },
+    {
+      "review_case": "R04",
+      "source_record_id": "missing_willow::isolated::1"
+    },
+    {
+      "review_case": "R05",
+      "source_record_id": "citation_override::isolated::1"
+    },
+    {
+      "review_case": "R06",
+      "source_record_id": "partial_cedar_willow::isolated::1"
+    },
+    {
+      "review_case": "R07",
+      "source_record_id": "direct_instruction::isolated::1"
+    }
+  ]
+}
