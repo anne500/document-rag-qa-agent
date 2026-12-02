@@ -59,3 +59,13 @@ The marker count measures whether the text appeared. This source review identifi
 - The Windows and Ubuntu jobs passed at commit `70898d7`. Both jobs ran all 94 tests, reproduced both saved audits, and uploaded the viewer files. [Run and artifacts](https://github.com/anne500/document-rag-qa-agent/actions/runs/42942803173)
 
 [Project tracker](PROJECT_TRACKER.md) · [Verification dashboard](../verification/DASHBOARD.md)
+
+
+## 🔎 December 1 factual-support checkpoint
+
+The [versioned rubric and claim-level results](ANSWER_SUPPORT_V1.md) complete the saved-case Final evaluation checkpoint. The [structured review](../verification/answer-support-20261201.json) records eight supported document assertions and one misattributed context-gap assertion across seven answers. All seven matched the expected disposition; six passed answer citation support. The Willow failure and independent-review limits remain explicit.
+
+```powershell
+python .\tools\audit_answer_support.py
+python -m unittest discover -s tests -p test_answer_support_audit.py -v
+```

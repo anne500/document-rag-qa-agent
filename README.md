@@ -539,8 +539,15 @@ corruption: it reports the two citation warnings while passing consistency.
 
 ## 🔗 Extension 6: Citation and Abstention Evaluation
 
-**🟩 Numeric guard and two live retry outcomes audited; 89 development tests passed.
-🟠 Factual-support and broader semantic-abstention evaluation pending.**
+**🟩 Saved factual-support evaluation reviewed December 1, 2026.**
+
+Seven saved answers matched their expected dispositions; six passed assistant
+citation-support review. All seven displayed answers passed numeric validation.
+The partial Cedar/Willow answer retains a misattributed Birch citation.
+[Claim-level findings, rubric v1.0 and reproduction commands](guides/ANSWER_SUPPORT_V1.md)
+
+The four new audit regression tests passed locally. Independent human ratings
+and broader live comparisons remain pending.
 
 The optional answer-boundary check validates numeric labels before display,
 retries once using the same excerpts, and withholds a still-invalid answer.
@@ -590,6 +597,7 @@ Published: July 2, 2026.
 | Repository extensions | Fictional project fixtures, page-specific PDF verification, retrieval experiments, automatic startup index refresh, retrieval evaluation, identifier-priority comparison, multi-document answer-review, frozen-context prompt comparison labs, and citation-guard evaluation, verification records, and visual documentation |
 
 The original tutorial is credited for the learning foundation. Repository adaptations, experiments, and research connections are documented separately.
+
 
 
 

@@ -129,3 +129,16 @@ and one withheld live retry. The accepted repair still fails semantic citation
 support. Keep numeric validity, factual support, and abstention quality separate.
 Use [the tracker](../guides/PROJECT_TRACKER.md) as the current status table for
 both the tutorial and all extensions. Future implementation remains planned.
+
+
+## 🔎 Final factual-support checkpoint · December 1, 2026
+
+| Check | Result | Evidence |
+| --- | --- | --- |
+| Expected disposition and claim completeness | 🟩 7/7 each, assistant reviewed | [Rubric and findings](../guides/ANSWER_SUPPORT_V1.md) |
+| Selected document assertions | 🟩 8/8 supported | [Assertion review](answer-support-20261201.json) |
+| Whole-answer citation support | 🔴 6/7, Willow gap cites Birch | [Preserved failure](../guides/ANSWER_SUPPORT_V1.md#-preserved-willow-failure) |
+| Missing, partial and conflicting evidence | 🟩 3/3 appropriate dispositions | [Reviewed capture](answer-evidence-runs/20261111-windows-reviewed.json) |
+| Provenance, quotes and numeric replay | 🟩 Seven records and eight attempts audited; four new regression tests passed locally | [Offline audit](../tools/audit_answer_support.py) |
+
+Independent human ratings remain pending. This checkpoint reuses the saved fixed-context capture and records no new live inference.

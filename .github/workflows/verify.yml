@@ -38,6 +38,8 @@ jobs:
         run: |
           python tools/audit_prompt_run.py verification/prompt-runs/20261111T001306Z-98deeb8f
           python tools/audit_citation_guard_run.py verification/citation-guard-runs/20261111T011524Z-f2bde230
+      - name: Audit saved factual-support review
+        run: python tools/audit_answer_support.py
       - name: Exercise the evidence lab and build viewers
         run: |
           python eval_answer_evidence.py --output evidence-examples.json
@@ -51,3 +53,4 @@ jobs:
             evidence-examples-viewer.html
             evidence-examples.json
           if-no-files-found: error
+

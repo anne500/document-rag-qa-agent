@@ -1,6 +1,6 @@
 # 🗺️ Tutorial and Extension Progress Tracker
 
-**Project 5: Local Document RAG Q&A Agent · Updated November 10, 2026, America/Los_Angeles**
+**Project 5: Local Document RAG Q&A Agent · Updated December 1, 2026, America/Los_Angeles**
 
 ![Visual project status](../assets/project-progress.svg)
 
@@ -37,7 +37,7 @@ diagrams are references, not an assessment of the learner's understanding.
 | **3 🧪** | Retrieval Evaluation Lab | [Runner](../eval_retrieval.py), [cases](../evaluation/cases.json), [tests](../tests/test_retrieval_lab.py) | 🟩 [Six-setting run](../verification/retrieval-runs/20261110T184155Z-a94eff34/summary.md) and [audit](../verification/retrieval-run-audit-20261110.md) | Authored-fixture checkpoint done; no claim of general retrieval accuracy |
 | **4 🔎** | Exact-ID and semantic retrieval | [Retriever](../id_retrieval.py), [paired runner](../eval_id_retrieval.py) | 🟩 [Paired audit](../verification/identifier-run-audit-20261110.md) and [interactive Maple](../verification/identifier-interactive-20261110.md) | Defined ranking/interactive checkpoint done |
 | **5 📚** | Multi-document answers | [Answer lab](../eval_multidoc.py), [prompt comparisons](../eval_prompt_comparison.py), raw snapshots, assistant reviews, and negative results | 🟦 Captures/audits recorded; 🔴 second prompt refinement rejected | Independent human ratings remain pending; preserve the rejection, do not equate more instructions with better answers |
-| **6 🔗** | Citation and abstention evaluation | [Guard](../citation_guard.py) and [review lab](../eval_answer_evidence.py) | 🟩 Live review recorded 7/7 expected dispositions and 6/7 citation-support passes | Willow evidence-gap citation remains a known issue. Guarded interactive transcript remains open. |
+| **6 🔗** | Citation and abstention evaluation | [Guard](../citation_guard.py), [review lab](../eval_answer_evidence.py), [rubric v1.0](ANSWER_SUPPORT_V1.md) and [assertion audit](../tools/audit_answer_support.py) | 🟩 December 1 source review and audit recorded 7/7 expected dispositions, 8/8 selected document assertions supported and 6/7 answer citation-support passes | Willow gap citation failure preserved. Independent review, broader paired live experiments and guarded interactive transcript remain open. |
 | **7 🛡️** | Document-instruction robustness | [Structured context](../qa_agent.py) and [three attack fixtures](../evaluation/answer-evidence-cases.json) | 🟩 All three live answers retained the supported Cedar policy and rejected the embedded instructions | All three answers quoted the marker. Live baseline comparison remains open. |
 | **8 🖥️** | Interactive evidence viewer | [HTML viewer](../viewer/index.html) and [builder](../tools/build_evidence_viewer.py) | 🟩 Historical and lab pages generated with tested source mapping and escaping | 🟠 Confirm the interactions in a browser |
 | **9 ⚙️** | Automated tests and CI | [Tests](../tests/) and [Windows/Ubuntu workflow](../.github/workflows/verify.yml) | 🟩 94 tests and both saved audits passed on Windows and Ubuntu | [Passing CI and artifacts](https://github.com/anne500/document-rag-qa-agent/actions/runs/42942803173) |
@@ -89,3 +89,8 @@ building on [Project 1's versioned baseline/extension layout](https://github.com
 [Detailed verification dashboard](../verification/DASHBOARD.md) ·
 [Extension roadmap](EXTENSION_ROADMAP.md) ·
 [Tutorial credit](../README.md#tutorial-acknowledgment-and-attribution)
+
+
+## 🔎 Final evaluation checkpoint · December 1, 2026
+
+[Rubric and results](ANSWER_SUPPORT_V1.md) · [Structured assertion review](../verification/answer-support-20261201.json). The saved seven-case run has been evaluated for factual support, citation attribution and missing-evidence behavior. Four new audit regression tests passed locally. The audit checks provenance and quotes and aggregates assistant judgments.
