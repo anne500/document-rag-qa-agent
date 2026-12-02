@@ -22,7 +22,7 @@ class AnswerSupportAuditTests(unittest.TestCase):
     def test_rejects_changed_source_answer(self):
         report = copy.deepcopy(self.report)
         report['records'][0]['guard']['answer'] += ' No approval is required.'
-        with self.assertRaisesRegex(ValueError, 'Answer digest'):
+        with self.assertRaisesRegex(ValueError, 'Source report digest'):
             audit(self.review, report)
 
     def test_rejects_evidence_quote_assigned_to_wrong_source(self):
@@ -37,6 +37,10 @@ class AnswerSupportAuditTests(unittest.TestCase):
         self.review['records'].pop()
         with self.assertRaisesRegex(ValueError, 'every source record'):
             audit(self.review, self.report)
+
+    def test_accepts_same_report_with_windows_line_endings(self):
+        windows_json = json.dumps(self.report, indent=2).replace('\n', '\r\n')
+        self.assertEqual(audit(self.review, json.loads(windows_json))['records_checked'], 7)
 
 
 if __name__ == '__main__':

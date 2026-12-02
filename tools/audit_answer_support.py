@@ -1,7 +1,6 @@
 """Check saved review provenance and quotes, then summarize assistant ratings."""
 
 import argparse
-import hashlib
 import json
 from pathlib import Path
 import sys
@@ -22,6 +21,8 @@ def require(condition, message):
 def audit(review, report):
     require(review['schema_version'] == 1 and review['rubric_version'] == '1.0',
             'Unsupported review schema or rubric')
+    require(review['source_report_digest_format'] == 'canonical_json_fingerprint_v1' and
+            fingerprint(report) == review['source_report_sha256'], 'Source report digest mismatch')
     rows = report['records']
     ratings = review['records']
     ids = [row['id'] for row in rows]
@@ -95,8 +96,6 @@ def main():
     args = parser.parse_args()
     review = json.loads(args.review.read_text(encoding='utf-8'))
     source = ROOT / review['source_report']
-    require(hashlib.sha256(source.read_bytes()).hexdigest() == review['source_report_sha256'],
-            'Source report digest mismatch')
     print(json.dumps(audit(review, json.loads(source.read_text(encoding='utf-8'))), indent=2))
 
 

@@ -93,4 +93,4 @@ building on [Project 1's versioned baseline/extension layout](https://github.com
 
 ## 🔎 Final evaluation checkpoint · December 1, 2026
 
-[Rubric and results](ANSWER_SUPPORT_V1.md) · [Structured assertion review](../verification/answer-support-20261201.json). The saved seven-case run has been evaluated for factual support, citation attribution and missing-evidence behavior. Four new audit regression tests passed locally. The audit checks provenance and quotes and aggregates assistant judgments.
+[Rubric and results](ANSWER_SUPPORT_V1.md) · [Structured assertion review](../verification/answer-support-20261201.json). The saved seven-case run has been evaluated for factual support, citation attribution and missing-evidence behavior. Five new audit regression tests passed locally. The audit checks provenance and quotes and aggregates assistant judgments.

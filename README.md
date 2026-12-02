@@ -546,7 +546,7 @@ citation-support review. All seven displayed answers passed numeric validation.
 The partial Cedar/Willow answer retains a misattributed Birch citation.
 [Claim-level findings, rubric v1.0 and reproduction commands](guides/ANSWER_SUPPORT_V1.md)
 
-The four new audit regression tests passed locally. Independent human ratings
+The five new audit regression tests passed locally. Independent human ratings
 and broader live comparisons remain pending.
 
 The optional answer-boundary check validates numeric labels before display,

@@ -139,6 +139,6 @@ both the tutorial and all extensions. Future implementation remains planned.
 | Selected document assertions | 🟩 8/8 supported | [Assertion review](answer-support-20261201.json) |
 | Whole-answer citation support | 🔴 6/7, Willow gap cites Birch | [Preserved failure](../guides/ANSWER_SUPPORT_V1.md#-preserved-willow-failure) |
 | Missing, partial and conflicting evidence | 🟩 3/3 appropriate dispositions | [Reviewed capture](answer-evidence-runs/20261111-windows-reviewed.json) |
-| Provenance, quotes and numeric replay | 🟩 Seven records and eight attempts audited; four new regression tests passed locally | [Offline audit](../tools/audit_answer_support.py) |
+| Provenance, quotes and numeric replay | 🟩 Seven records and eight attempts audited; five new regression tests passed locally | [Offline audit](../tools/audit_answer_support.py) |
 
 Independent human ratings remain pending. This checkpoint reuses the saved fixed-context capture and records no new live inference.

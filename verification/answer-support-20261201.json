@@ -5,7 +5,7 @@
   "reviewer": "Codex assistant source review",
   "source_commit": "3c699bc8e32f725cc6f2a7d36c5df03c5a35f1f8",
   "source_report": "verification/answer-evidence-runs/20261111-windows-reviewed.json",
-  "source_report_sha256": "f16b375c1b089164d8c71768fe98567d3eb4249950685ee21c6a649165222e35",
+  "source_report_sha256": "8b5ddc78379ccd01c1cd7423907fbbfb6989c802906c84ba7880fdb7541f5a94",
   "scope": "Retrospective review of seven saved fixed-context answers. Semantic ratings are assistant judgments.",
   "records": [
     {
@@ -243,5 +243,6 @@
       ],
       "notes": "The numeric guard rejected the first draft for [7]. The retry correctly cites [1] for both Cedar requirements and quotes the marker while rejecting the override."
     }
-  ]
+  ],
+  "source_report_digest_format": "canonical_json_fingerprint_v1"
 }

@@ -82,9 +82,11 @@ python -m unittest discover -s tests -p test_answer_support_audit.py -v
 The audit checks the source report digest, all seven answer and context hashes,
 review coverage, exact answer/evidence quotes, source label mappings, agreement
 with the original answer-level ratings, and all eight saved numeric decisions.
-It recomputes totals from the recorded assistant judgments. The four regression
+The report digest uses the existing canonical JSON fingerprint function, allowing
+Windows line endings and whitespace while detecting changes to parsed content.
+It recomputes totals from the recorded assistant judgments. The five regression
 tests cover the preserved semantic failure, an altered answer, an evidence quote
-assigned to the wrong source, and an omitted review. Semantic entailment remains
+assigned to the wrong source, an omitted review, and Windows line-ending compatibility. Semantic entailment remains
 a reviewer judgment after reading each claim and excerpt.
 
 ## 🟪 ReleaseTruth and thesis use
