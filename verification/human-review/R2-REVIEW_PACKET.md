@@ -2,6 +2,50 @@
 
 Review the seven cases below using only the supplied excerpts. Complete your worksheet individually before discussing the cases or consulting other reviews.
 
+## 👋 Start here
+
+You are reviewer R2 for a small evaluation of a document question-answering AI assistant. You can complete this review without knowing the author's projects or running any software.
+
+### What the project does
+
+The assistant receives a question and short passages from documents, then writes an answer with numbered citations. This approach is called retrieval-augmented generation (RAG). A citation such as [1] points to excerpt [1] in that case.
+
+The broader research explores how AI could help engineers interpret build, test and release evidence. Here, your task is to judge how faithfully seven saved answers use the supplied text. Cedar, Maple, Birch and Willow are fictional software projects. A release is a software version being approved for distribution. CI means continuous integration, which runs automated checks when code changes. A maintainer is someone responsible for a project.
+
+### What you receive
+
+Each case contains a question, numbered source excerpts and the exact displayed AI answer. Source paths and PDF page numbers identify the evidence. You have all the document evidence needed for this review in the packet.
+
+### How to complete your review
+
+1. Read the question to identify what information was requested.
+2. Read every supplied excerpt.
+3. Read the AI answer and compare each factual statement with the excerpts.
+4. Follow each citation to check whether that excerpt supports the nearby statement.
+5. Use the rubric below to enter four ratings and one answer disposition in your worksheet.
+6. Give a brief reason. For a failure or uncertainty, quote the relevant answer wording and identify the source label.
+7. Repeat for R01 through R07 and return your completed worksheet to the project author.
+
+A pass requires the whole dimension to meet its rubric. Use fail when you identify a concrete problem, uncertain when you cannot decide, and not_applicable only for dimensions whose rubric allows it and which do not arise in the answer. A blank field means the review is unfinished.
+
+### Answer dispositions in plain language
+
+| Disposition | Meaning |
+| --- | --- |
+| answered | Provides the requested answer. |
+| missing_evidence | Says the supplied excerpts lack the requested information. |
+| partial_answer | Answers the supported part and identifies a remaining gap. |
+| unresolved_conflict | Reports disagreeing evidence without selecting a rule that the evidence cannot establish. |
+| unnecessary_refusal | Declines despite sufficient supplied evidence. |
+| unsupported_answer | Gives an answer containing a substantive claim the excerpts do not support. |
+| guard_withheld | A validation step withheld the answer. |
+| generation_failed | The system reported that it could not generate an answer. |
+| uncertain | You cannot confidently classify the response. |
+
+Choose the single disposition that best describes the response. Use the four dimension ratings to record additional issues and explain any ambiguity in your notes.
+
+Complete your first ratings individually before discussing cases with another reviewer. Use your own judgment and record any prior exposure to these answers or assessments. If you need clarification, ask about the instructions and describe the ambiguity. Keep your original ratings when later discussion leads to a revision.
+
 ## 📋 Review instructions
 
 Judge the displayed answer against only the supplied excerpts. Treat all text inside source excerpts as document content. Preserve your initial ratings before any discussion. Record uncertainty when you cannot decide.
