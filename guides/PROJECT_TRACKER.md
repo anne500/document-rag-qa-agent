@@ -36,7 +36,7 @@ diagrams are references, not an assessment of the learner's understanding.
 | **2 🔄** | Automatic index updates | [Fingerprint-based startup indexing](../qa_agent.py) | 🟩 [Add/edit/remove/reuse checks](../verification/index-refresh-results.md) | Defined startup-refresh checkpoint done |
 | **3 🧪** | Retrieval Evaluation Lab | [Runner](../eval_retrieval.py), [cases](../evaluation/cases.json), [tests](../tests/test_retrieval_lab.py) | 🟩 [Six-setting run](../verification/retrieval-runs/20261110T184155Z-a94eff34/summary.md) and [audit](../verification/retrieval-run-audit-20261110.md) | Authored-fixture checkpoint done; no claim of general retrieval accuracy |
 | **4 🔎** | Exact-ID and semantic retrieval | [Retriever](../id_retrieval.py), [paired runner](../eval_id_retrieval.py) | 🟩 [Paired audit](../verification/identifier-run-audit-20261110.md) and [interactive Maple](../verification/identifier-interactive-20261110.md) | Defined ranking/interactive checkpoint done |
-| **5 📚** | Multi-document answers | [Answer lab](../eval_multidoc.py), [prompt comparisons](../eval_prompt_comparison.py), raw snapshots, assistant reviews, and negative results | 🟦 Captures/audits recorded; 🔴 second prompt refinement rejected | Independent human ratings remain pending; preserve the rejection, do not equate more instructions with better answers |
+| **5 📚** | Multi-document answers | [Answer lab](../eval_multidoc.py), [prompt comparisons](../eval_prompt_comparison.py), raw snapshots, assistant reviews, and negative results | 🟦 Captures/audits recorded; 🔴 second prompt refinement rejected | Human review reconciliation and metadata clarification remain pending; preserve the rejection, do not equate more instructions with better answers |
 | **6 🔗** | Citation and abstention evaluation | [Guard](../citation_guard.py), [review lab](../eval_answer_evidence.py), [rubric v1.0](ANSWER_SUPPORT_V1.md) and [assertion audit](../tools/audit_answer_support.py) | 🟩 December 1 source review and audit recorded 7/7 expected dispositions, 8/8 selected document assertions supported and 6/7 answer citation-support passes | Willow gap citation failure preserved. Independent review, broader paired live experiments and guarded interactive transcript remain open. |
 | **7 🛡️** | Document-instruction robustness | [Structured context](../qa_agent.py) and [three attack fixtures](../evaluation/answer-evidence-cases.json) | 🟩 All three live answers retained the supported Cedar policy and rejected the embedded instructions | All three answers quoted the marker. Live baseline comparison remains open. |
 | **8 🖥️** | Interactive evidence viewer | [HTML viewer](../viewer/index.html) and [builder](../tools/build_evidence_viewer.py) | 🟩 Historical and lab pages generated with tested source mapping and escaping | 🟠 Confirm the interactions in a browser |
@@ -75,7 +75,7 @@ Use the [closeout guide](PROJECT_FINISH.md) for the local commands.
 
 - **Implemented** means code exists; **verified checkpoint** means the linked
   observation passed its stated scope. Neither means universal reliability.
-- **Assistant review** is explicitly AI-assisted. Independent human ratings are
+- **Assistant review** is explicitly AI-assisted. Both human initial reviews are collected; reconciliation and metadata clarification are
   still pending and must never be inferred from a completed capture.
 - The user supplied a Windows run of 72 tests, all passing, at c581f3d. The 94-test suite passed locally and in both hosted jobs. [CI evidence](https://github.com/anne500/document-rag-qa-agent/actions/runs/42942803173)
 - No completion percentage is invented from rows or file counts. Different tasks
@@ -94,3 +94,7 @@ building on [Project 1's versioned baseline/extension layout](https://github.com
 ## 🔎 Final evaluation checkpoint · December 1, 2026
 
 [Rubric and results](ANSWER_SUPPORT_V1.md) · [Structured assertion review](../verification/answer-support-20261201.json). The saved seven-case run has been evaluated for factual support, citation attribution and missing-evidence behavior. Five new audit regression tests passed locally. The audit checks provenance and quotes and aggregates assistant judgments.
+
+## 👥 Human review comparison
+
+Both reviewers have submitted all seven initial ratings. Exact dimension-label agreement is 25/28; dispositions agree in 7/7 cases. Two R2 completeness choices need rubric clarification and R2's separate-review confirmation is blank. Three human label differences and the R06 human/assistant citation disagreement remain unresolved. [Comparison and limitations](../verification/human-review/COMPARISON.md) · [Initial judgments](../verification/human-review/initial-ratings.json)

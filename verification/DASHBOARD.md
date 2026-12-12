@@ -141,4 +141,8 @@ both the tutorial and all extensions. Future implementation remains planned.
 | Missing, partial and conflicting evidence | 🟩 3/3 appropriate dispositions | [Reviewed capture](answer-evidence-runs/20261111-windows-reviewed.json) |
 | Provenance, quotes and numeric replay | 🟩 Seven records and eight attempts audited; five new regression tests passed locally | [Offline audit](../tools/audit_answer_support.py) |
 
-Independent human ratings remain pending. This checkpoint reuses the saved fixed-context capture and records no new live inference.
+Both human initial reviews are collected. Reconciliation and metadata clarification remain pending. This checkpoint reuses the saved fixed-context capture and records no new live inference.
+
+## 👥 Human reviews collected
+
+R1 and R2 each rated all seven cases. Initial disposition agreement is 7/7 and exact dimension-label agreement is 25/28. Two R2 completeness entries are outside the allowed choices, and the separate-review metadata field is blank. [Comparison, three label differences and R06 citation disagreement](human-review/COMPARISON.md). Reconciliation remains pending.
