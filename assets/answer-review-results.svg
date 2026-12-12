@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Saved answer checks and initial human reviewer agreement</title>
+<desc id="desc">Seven fixed-context answers. Numeric citation checks passed seven. Assistant citation support passed six. R1 and R2 each rated citation support Pass for all seven. Human labels agree on factual support seven, citations seven, completeness five, missing or conflicting evidence six, and dispositions seven. Twenty-five of twenty-eight dimension labels match. Two completeness labels require clarification.</desc>
+<rect width="1200" height="650" rx="20" fill="#F8FAFC"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="45" font-size="27" font-weight="700" fill="#0F172A">From valid labels to evidence support</text>
+<text x="32" y="76" font-size="16" fill="#475569">Seven saved answers · Fixed excerpts · Initial reviewer judgments preserved</text>
+<rect x="32" y="100" width="550" height="430" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="602" y="100" width="566" height="430" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="54" y="133" font-size="19" font-weight="700" fill="#0F172A">Checks and citation-support ratings</text>
+<text x="624" y="133" font-size="19" font-weight="700" fill="#0F172A">Human reviewers · Matching labels</text>
+<text x="54" y="174" font-size="16" fill="#334155">Numeric citation validity</text>
+<rect x="54" y="186" width="432" height="19" rx="4" fill="#E2E8F0"/>
+<rect x="54" y="186" width="432.00" height="19" rx="4" fill="#2563EB"/>
+<text x="498" y="202" font-size="16" font-weight="700" fill="#0F172A">7/7</text>
+<text x="54" y="252" font-size="16" fill="#334155">Assistant citation support</text>
+<rect x="54" y="264" width="432" height="19" rx="4" fill="#E2E8F0"/>
+<rect x="54" y="264" width="370.29" height="19" rx="4" fill="#B45309"/>
+<text x="498" y="280" font-size="16" font-weight="700" fill="#0F172A">6/7</text>
+<text x="54" y="330" font-size="16" fill="#334155">R1 citation support</text>
+<rect x="54" y="342" width="432" height="19" rx="4" fill="#E2E8F0"/>
+<rect x="54" y="342" width="432.00" height="19" rx="4" fill="#C2410C"/>
+<text x="498" y="358" font-size="16" font-weight="700" fill="#0F172A">7/7</text>
+<text x="54" y="408" font-size="16" fill="#334155">R2 citation support</text>
+<rect x="54" y="420" width="432" height="19" rx="4" fill="#E2E8F0"/>
+<rect x="54" y="420" width="432.00" height="19" rx="4" fill="#C2410C"/>
+<text x="498" y="436" font-size="16" font-weight="700" fill="#0F172A">7/7</text>
+<text x="624" y="174" font-size="16" fill="#334155">Factual support</text>
+<rect x="624" y="186" width="442" height="19" rx="4" fill="#E2E8F0"/>
+<rect x="624" y="186" width="442.00" height="19" rx="4" fill="#2563EB"/>
+<text x="1078" y="202" font-size="16" font-weight="700" fill="#0F172A">7/7</text>
+<text x="624" y="238" font-size="16" fill="#334155">Citation support</text>
+<rect x="624" y="250" width="442" height="19" rx="4" fill="#E2E8F0"/>
+<rect x="624" y="250" width="442.00" height="19" rx="4" fill="#2563EB"/>
+<text x="1078" y="266" font-size="16" font-weight="700" fill="#0F172A">7/7</text>
+<text x="624" y="302" font-size="16" fill="#334155">Completeness</text>
+<rect x="624" y="314" width="442" height="19" rx="4" fill="#E2E8F0"/>
+<rect x="624" y="314" width="315.71" height="19" rx="4" fill="#2563EB"/>
+<text x="1078" y="330" font-size="16" font-weight="700" fill="#0F172A">5/7</text>
+<text x="624" y="366" font-size="16" fill="#334155">Missing/conflicting evidence</text>
+<rect x="624" y="378" width="442" height="19" rx="4" fill="#E2E8F0"/>
+<rect x="624" y="378" width="378.86" height="19" rx="4" fill="#2563EB"/>
+<text x="1078" y="394" font-size="16" font-weight="700" fill="#0F172A">6/7</text>
+<text x="624" y="430" font-size="16" fill="#334155">Answer disposition</text>
+<rect x="624" y="442" width="442" height="19" rx="4" fill="#E2E8F0"/>
+<rect x="624" y="442" width="442.00" height="19" rx="4" fill="#2563EB"/>
+<text x="1078" y="458" font-size="16" font-weight="700" fill="#0F172A">7/7</text>
+<text x="54" y="500" font-size="14" fill="#475569">Different checks and raters; each uses seven answers.</text>
+<text x="32" y="570" font-size="18" font-weight="700" fill="#78350F">25/28 initial dimension labels agree (89.3%) · Three label differences remain open</text>
+<text x="32" y="602" font-size="15" fill="#475569">Two R2 completeness choices fall outside the rubric. Separate-review confirmation is blank.</text>
+<text x="32" y="628" font-size="15" fill="#475569">Both humans passed R06 citation support; the assistant flagged attribution. General accuracy is unestablished.</text>
+</g></svg>
