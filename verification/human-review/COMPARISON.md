@@ -74,3 +74,7 @@ final comparison with original and reconciled ratings kept separately.
 
 [Source evaluation rubric](../../guides/ANSWER_SUPPORT_V1.md) ·
 [Project tracker](../../guides/PROJECT_TRACKER.md)
+
+## ✅ Reporting checkpoint
+
+Collection of both initial human reviews and the descriptive comparison is complete. The unresolved points above remain explicit limitations. [Final Report and Presentation handoff](../../guides/PROJECT5_FINAL_HANDOFF.md) provides wording that preserves those limits. No consensus or reconciled score is claimed.

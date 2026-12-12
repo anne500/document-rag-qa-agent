@@ -2,7 +2,7 @@
 
 **Rubric v1.0 · Reviewed December 1, 2026 · Project 5**
 
-🟩 Saved evidence checked · 🔴 Citation failure preserved · 🟠 Independent review pending
+🟩 Saved evidence checked · 🔴 Citation failure preserved · 🟩 Two initial human reviews collected · 🟠 Clarification and reconciliation pending
 
 The Final evaluation checkpoint reviews the seven saved Windows answers from
 November 11 against the exact excerpts supplied to Qwen 3.5 4B. It adds a
@@ -106,7 +106,7 @@ Report-ready wording follows.
 > citation support. One partial answer attached a Birch citation to a Willow
 > evidence gap. All seven displayed answers passed numeric citation validation.
 > The result motivates separate claim-support and citation-attribution review
-> for ReleaseTruth. Independent human review remains pending.
+> for ReleaseTruth. Two initial human reviews and their comparison are now recorded;\n> see the [Final Report handoff](PROJECT5_FINAL_HANDOFF.md) for the human findings and limitations.
 
 ## 🟠 Scope and further experiments
 
@@ -126,8 +126,7 @@ the same case/trial pairs and retain regressions. A seven-case, two-configuratio
 comparison needs 42 initial generations plus any bounded retries. This protocol
 is documented for future comparisons; this milestone uses the existing capture.
 
-Independent human review, a new paired live comparison, the guarded interactive
-transcript and viewer browser interactions remain open in the project tracker.
+Human-review clarification and reconciliation, a new paired live comparison, the\nguarded interactive transcript and viewer browser interactions remain open in the\nproject tracker. Both initial human reviews are collected.
 
 [Project tracker](PROJECT_TRACKER.md) · [Closeout guide](PROJECT_FINISH.md) ·
 [Verification dashboard](../verification/DASHBOARD.md)
